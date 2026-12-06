@@ -2,7 +2,7 @@
   "schema_version": 2,
   "provider": "Verda",
   "source_url": "https://verda.com/pricing",
-  "checked_on": "2026-12-05",
+  "checked_on": "2026-12-06",
   "collection_method": "Automated daily extraction of the public HTML table and schema.org offers",
   "currency": "USD",
   "unit": "per GPU-hour",
@@ -82,10 +82,10 @@
     "Refreshed automatically once a day from the public source page.",
     "providers: comparison on-demand prices from other suppliers; they publish no term-discount schedule, so no term curve is derived for them."
   ],
-  "collected_at": "2026-12-05T14:28:00+00:00",
-  "source_sha256": "b88c2a06ebc80827b90d97215b62127a3eba494fc070ad47940cdf4ab08b9444",
+  "collected_at": "2026-12-06T14:29:21+00:00",
+  "source_sha256": "f0b7227c69234f5a0c7dcb8c72b2caf1dd098ad40343e301bbbd7e9f24444eb3",
   "review_status": "automated extraction; validated against sanity bounds",
-  "previous_checked_on": "2026-12-04",
+  "previous_checked_on": "2026-12-05",
   "providers": {
     "hyperstack": {
       "name": "Hyperstack",
@@ -165,7 +165,7 @@
         }
       },
       "tier": "self-service",
-      "checked_on": "2026-12-05",
+      "checked_on": "2026-12-06",
       "status": "ok",
       "source_sha256": "8bb1d746d43d5d9000fc72c760f6a4667f895c987c77787f45ebb4a7214c76fe"
     },
@@ -208,7 +208,7 @@
           "reserved_term": "duration buckets as published; longer terms on request"
         }
       },
-      "checked_on": "2026-12-05",
+      "checked_on": "2026-12-06",
       "status": "ok",
       "source_sha256": "db2f21b3a1fa5294cabbabe241073c80ecea1fe9adab5fe1dd8b150e03ff1503"
     },
@@ -235,7 +235,7 @@
           "reserved_term": "1, 3 and 5 year reservations as published"
         }
       },
-      "checked_on": "2026-12-05",
+      "checked_on": "2026-12-06",
       "status": "ok",
       "source_sha256": "8150bb8f550f97b4a0c5f7965ff28b509aa5d218005ce518f03f5e3d9d2c9471"
     }
