@@ -2,7 +2,7 @@
   "schema_version": 2,
   "provider": "Verda",
   "source_url": "https://verda.com/pricing",
-  "checked_on": "2026-12-10",
+  "checked_on": "2026-12-11",
   "collection_method": "Automated daily extraction of the public HTML table and schema.org offers",
   "currency": "USD",
   "unit": "per GPU-hour",
@@ -82,10 +82,10 @@
     "Refreshed automatically once a day from the public source page.",
     "providers: comparison on-demand prices from other suppliers; they publish no term-discount schedule, so no term curve is derived for them."
   ],
-  "collected_at": "2026-12-10T20:58:17+00:00",
-  "source_sha256": "c6766d0c7834c5a40257192555ea65e648ba0146f11f5f16733c38d5d2c1650e",
+  "collected_at": "2026-12-11T22:04:01+00:00",
+  "source_sha256": "f72575b2d32f9642a1a75524433fdaeacb55f5c8a6c7cd5b6a04a8c5833b0213",
   "review_status": "automated extraction; validated against sanity bounds",
-  "previous_checked_on": "2026-12-09",
+  "previous_checked_on": "2026-12-10",
   "providers": {
     "hyperstack": {
       "name": "Hyperstack",
@@ -165,9 +165,9 @@
         }
       },
       "tier": "self-service",
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "status": "ok",
-      "source_sha256": "59abfbbb8504f527cc33f5f0a757d7b56c1030c0bcb9d55052a377703fb34578"
+      "source_sha256": "b398eea593a984ed0006489a94a0c4d8e9912ddae03a6551fa6f15b32bad11e3"
     },
     "together": {
       "name": "Together AI",
@@ -208,9 +208,9 @@
           "reserved_term": "duration buckets as published; longer terms on request"
         }
       },
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "status": "ok",
-      "source_sha256": "307d715006486d117d8ed5070fb50e30264951d698e6957597e48a1b06496fd7"
+      "source_sha256": "666f4cc4decbf77bd68ca8b60978e950c3895bf79eeb3186c5652e8caa039b5d"
     },
     "azure": {
       "name": "Microsoft Azure",
@@ -235,7 +235,7 @@
           "reserved_term": "1, 3 and 5 year reservations as published"
         }
       },
-      "checked_on": "2026-12-10",
+      "checked_on": "2026-12-11",
       "status": "ok",
       "source_sha256": "8150bb8f550f97b4a0c5f7965ff28b509aa5d218005ce518f03f5e3d9d2c9471"
     }
