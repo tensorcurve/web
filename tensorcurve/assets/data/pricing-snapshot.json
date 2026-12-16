@@ -2,7 +2,7 @@
   "schema_version": 2,
   "provider": "Verda",
   "source_url": "https://verda.com/pricing",
-  "checked_on": "2026-12-14",
+  "checked_on": "2026-12-16",
   "collection_method": "Automated daily extraction of the public HTML table and schema.org offers",
   "currency": "USD",
   "unit": "per GPU-hour",
@@ -82,10 +82,10 @@
     "Refreshed automatically once a day from the public source page.",
     "providers: comparison on-demand prices from other suppliers; they publish no term-discount schedule, so no term curve is derived for them."
   ],
-  "collected_at": "2026-12-14T22:52:20+00:00",
-  "source_sha256": "3a3f306c5b6aef4b4203828c5fa1a17587cd6388435bc508ca8d9900ab3fd80d",
+  "collected_at": "2026-12-16T01:19:28+00:00",
+  "source_sha256": "ff2528fdbe9fe9487f9a85de78c0d1795ce142c43f316b3ae405af4376a30c0c",
   "review_status": "automated extraction; validated against sanity bounds",
-  "previous_checked_on": "2026-12-13",
+  "previous_checked_on": "2026-12-14",
   "providers": {
     "hyperstack": {
       "name": "Hyperstack",
@@ -165,7 +165,7 @@
         }
       },
       "tier": "self-service",
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-16",
       "status": "ok",
       "source_sha256": "1c6bb8c07731f676d63d6dc08b21e3fe84c177aa24810d889d47fbe18fef7704"
     },
@@ -208,9 +208,9 @@
           "reserved_term": "duration buckets as published; longer terms on request"
         }
       },
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-16",
       "status": "ok",
-      "source_sha256": "0804d6e0c13fd560d6516fcfd6ddd2c4218b2c985c581745f6168e36a6b9ac39"
+      "source_sha256": "b5401b4698565a6e296a651d1791d5e2f57b315c77882af13469256fb596eddc"
     },
     "azure": {
       "name": "Microsoft Azure",
@@ -235,7 +235,7 @@
           "reserved_term": "1, 3 and 5 year reservations as published"
         }
       },
-      "checked_on": "2026-12-14",
+      "checked_on": "2026-12-16",
       "status": "ok",
       "source_sha256": "8150bb8f550f97b4a0c5f7965ff28b509aa5d218005ce518f03f5e3d9d2c9471"
     }
