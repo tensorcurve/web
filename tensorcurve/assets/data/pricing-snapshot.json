@@ -82,10 +82,10 @@
     "Refreshed automatically once a day from the public source page.",
     "providers: comparison on-demand prices from other suppliers; they publish no term-discount schedule, so no term curve is derived for them."
   ],
-  "collected_at": "2026-12-16T01:19:28+00:00",
-  "source_sha256": "ff2528fdbe9fe9487f9a85de78c0d1795ce142c43f316b3ae405af4376a30c0c",
+  "collected_at": "2026-12-16T16:04:16+00:00",
+  "source_sha256": "afecb58452b2ba3916b4af7ce2648009b112fba0ac9aafe854aada6caa4e8caa",
   "review_status": "automated extraction; validated against sanity bounds",
-  "previous_checked_on": "2026-12-14",
+  "previous_checked_on": "2026-12-16",
   "providers": {
     "hyperstack": {
       "name": "Hyperstack",
@@ -167,7 +167,7 @@
       "tier": "self-service",
       "checked_on": "2026-12-16",
       "status": "ok",
-      "source_sha256": "1c6bb8c07731f676d63d6dc08b21e3fe84c177aa24810d889d47fbe18fef7704"
+      "source_sha256": "687302d2e80c2ea5b294b3c3f1ca7df39781139e4abb790a013f00fe5f555173"
     },
     "together": {
       "name": "Together AI",
