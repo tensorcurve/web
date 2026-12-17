@@ -2,7 +2,7 @@
   "schema_version": 2,
   "provider": "Verda",
   "source_url": "https://verda.com/pricing",
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "collection_method": "Automated daily extraction of the public HTML table and schema.org offers",
   "currency": "USD",
   "unit": "per GPU-hour",
@@ -82,8 +82,8 @@
     "Refreshed automatically once a day from the public source page.",
     "providers: comparison on-demand prices from other suppliers; they publish no term-discount schedule, so no term curve is derived for them."
   ],
-  "collected_at": "2026-12-16T16:04:16+00:00",
-  "source_sha256": "afecb58452b2ba3916b4af7ce2648009b112fba0ac9aafe854aada6caa4e8caa",
+  "collected_at": "2026-12-17T11:44:59+00:00",
+  "source_sha256": "75468a6db296f8fc373ac39814fea1427af5dee262b9fb6db8fa449d9e227db7",
   "review_status": "automated extraction; validated against sanity bounds",
   "previous_checked_on": "2026-12-16",
   "providers": {
@@ -165,9 +165,9 @@
         }
       },
       "tier": "self-service",
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-17",
       "status": "ok",
-      "source_sha256": "687302d2e80c2ea5b294b3c3f1ca7df39781139e4abb790a013f00fe5f555173"
+      "source_sha256": "1191bc856ce7d6ec5b9cae4f82388960bf1292adf19bb0cf91e48adb58b701ae"
     },
     "together": {
       "name": "Together AI",
@@ -208,9 +208,9 @@
           "reserved_term": "duration buckets as published; longer terms on request"
         }
       },
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-17",
       "status": "ok",
-      "source_sha256": "b5401b4698565a6e296a651d1791d5e2f57b315c77882af13469256fb596eddc"
+      "source_sha256": "b737efa90678dbadcc7b10384e852a20b820fbd69b4d7c2f14672dbe6dca34ae"
     },
     "azure": {
       "name": "Microsoft Azure",
@@ -235,7 +235,7 @@
           "reserved_term": "1, 3 and 5 year reservations as published"
         }
       },
-      "checked_on": "2026-12-16",
+      "checked_on": "2026-12-17",
       "status": "ok",
       "source_sha256": "8150bb8f550f97b4a0c5f7965ff28b509aa5d218005ce518f03f5e3d9d2c9471"
     }
